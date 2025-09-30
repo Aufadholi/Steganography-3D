@@ -1,0 +1,2 @@
+[console_scripts]
+stegano3d = src.cli:main

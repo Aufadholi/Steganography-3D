@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: stegano-3d-model
+Version: 1.0.0
+Summary: Advanced 3D Steganography System for mesh models
+Author: TA1 Project
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Requires-Python: >=3.8
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: scipy>=1.7.0
+Requires-Dist: trimesh>=3.15.0
+Requires-Dist: meshio>=5.3.0
+Requires-Dist: cryptography>=3.4.0
+Requires-Dist: reedsolo>=1.5.4
+Requires-Dist: scikit-learn>=1.0.0
+Requires-Dist: matplotlib>=3.5.0
+Requires-Dist: tqdm>=4.62.0
+Requires-Dist: click>=8.0.0
+Dynamic: author
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
